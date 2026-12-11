@@ -1,0 +1,32 @@
+
+# Frontend
+streamlit
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Website scraping
+requests
+beautifulsoup4
+
+# Data processing
+pandas
+numpy
+
+# Embeddings and Vector Database
+sentence-transformers
+faiss-cpu
+
+# AWS Bedrock integration
+boto3
+
+# Configuration
+python-dotenv
+pydantic-settings
+
+# Monitoring
+plotly
+
+# Testing
+pytest

@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Logs
+logs/*.log
+
+# Generated vector database and index files
+*.faiss
+*.index
+
+# OS files
+.DS_Store
+Thumbs.db
